@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/joho/godotenv v1.5.1
 	github.com/microsoft/copilot-sdk/go/v2 v2.0.9
-	google.golang.org/genai v1.80.0
+	google.golang.org/genai v1.81.0
 )
 
 require (
