@@ -1,6 +1,6 @@
 module github.com/its-the-vibe/go-slack
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/slack-go/slack v0.36.0
