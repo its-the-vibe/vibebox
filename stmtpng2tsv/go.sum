@@ -51,6 +51,8 @@ github.com/microsoft/copilot-sdk/go/v2 v2.0.9 h1:N3AbADSpZAvh5+pmSaOF6PIf4fXu93R
 github.com/microsoft/copilot-sdk/go/v2 v2.0.9/go.mod h1:uhs/K0Qt3qMNAPRi02PWaMxwMdWHzFvbcTRGMMQUpzA=
 github.com/microsoft/copilot-sdk/go/v2 v2.0.10 h1:GJlNnrm1bJxdY4KqZOkplkPzPMV5eCPe9plWTMmVMt0=
 github.com/microsoft/copilot-sdk/go/v2 v2.0.10/go.mod h1:uhs/K0Qt3qMNAPRi02PWaMxwMdWHzFvbcTRGMMQUpzA=
+github.com/microsoft/copilot-sdk/go/v2 v2.0.11 h1:dCq/pOCATOe/frjsn+UPe7D4fTNIWSwCNMquM4dOE7c=
+github.com/microsoft/copilot-sdk/go/v2 v2.0.11/go.mod h1:uhs/K0Qt3qMNAPRi02PWaMxwMdWHzFvbcTRGMMQUpzA=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.opentelemetry.io/auto/sdk v1.2.1 h1:jXsnJ4Lmnqd11kwkBV2LgLoFMZKizbCi5fNZ/ipaZ64=
