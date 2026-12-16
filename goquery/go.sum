@@ -30,6 +30,8 @@ cloud.google.com/go/bigquery v1.86.4 h1:sxL6//g7a8ClT3XTT3tW6pRSDVTd2o7ionDpKjFe
 cloud.google.com/go/bigquery v1.86.4/go.mod h1:ARaEi5nWkz0WD4Ecxm4l9lioP2p1RP3lxGljJbmyMvA=
 cloud.google.com/go/bigquery v1.86.5 h1:Py1bdq5+JPDpLUw9MIcOjkFci7sjUflEDxNSYbKm2DA=
 cloud.google.com/go/bigquery v1.86.5/go.mod h1:gZp6y+Nr+T6kOdNGUS7twiBvpmdPQJFNndXy4V9dZS4=
+cloud.google.com/go/bigquery v1.87.0 h1:aKi+VkJZpgMo3cHPQPLbwM//xv1v/HUJPWGKGVsu0Ac=
+cloud.google.com/go/bigquery v1.87.0/go.mod h1:Y2FIPqg8HOgnniXCXpPi/rOeZeMgkudtfOZnqCdFjUg=
 cloud.google.com/go/compute/metadata v0.10.0 h1:pyKMUQSwchgkIBBJGdILqQbs/BNJXqwSA7Ej6LAvvtY=
 cloud.google.com/go/compute/metadata v0.10.0/go.mod h1:rGFHRrIif570kSibjFTMbt6/4/tzgJWFGI/HVol4GIk=
 cloud.google.com/go/datacatalog v1.33.0 h1:8V80PpoAGdOOr2QhBrp4wZ66MDCbATdAB/fmVmo5rlU=
