@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/joho/godotenv v1.5.1
-	github.com/microsoft/copilot-sdk/go/v2 v2.0.15
+	github.com/microsoft/copilot-sdk/go/v2 v2.0.16
 	google.golang.org/genai v1.84.0
 )
 
@@ -20,7 +20,7 @@ require (
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/jsonschema-go v0.4.3 // indirect
+	github.com/google/jsonschema-go v0.4.4 // indirect
 	github.com/google/s2a-go v0.1.9 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/googleapis/enterprise-certificate-proxy v0.3.15 // indirect
